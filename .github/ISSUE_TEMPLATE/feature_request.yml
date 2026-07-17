@@ -1,0 +1,22 @@
+name: Feature proposal
+description: Propose a focused improvement for a real user scenario.
+title: "[Idea]: "
+labels: [enhancement]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: What problem would this solve?
+    validations:
+      required: true
+  - type: textarea
+    id: outcome
+    attributes:
+      label: What outcome should the user see?
+    validations:
+      required: true
+  - type: textarea
+    id: scope
+    attributes:
+      label: Privacy and data implications
+      description: Explain whether the feature introduces any new data or contact surface.
