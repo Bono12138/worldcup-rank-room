@@ -1,22 +1,22 @@
-name: Feature proposal
-description: Propose a focused improvement for a real user scenario.
-title: "[Idea]: "
+name: 功能建议
+description: 为明确的真实使用场景提出改进建议
+title: "[建议] "
 labels: [enhancement]
 body:
   - type: textarea
     id: problem
     attributes:
-      label: What problem would this solve?
+      label: 想解决什么问题？
     validations:
       required: true
   - type: textarea
     id: outcome
     attributes:
-      label: What outcome should the user see?
+      label: 使用者最终应该看到什么结果？
     validations:
       required: true
   - type: textarea
     id: scope
     attributes:
-      label: Privacy and data implications
-      description: Explain whether the feature introduces any new data or contact surface.
+      label: 隐私与数据影响
+      description: 请说明该功能是否会引入新的数据或联系方式边界。

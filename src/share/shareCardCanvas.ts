@@ -460,7 +460,7 @@ function drawFooter(context: CanvasRenderingContext2D, model: ShareCardModel): v
 
   context.fillStyle = '#fff8f4';
   context.font = `760 25px ${CARD_FONT}`;
-  context.fillText('Tournament Rank Room', 104, 1210);
+  context.fillText('赛事榜单情报站', 104, 1210);
 
   context.fillStyle = '#d9bdb9';
   context.font = `500 21px ${CARD_FONT}`;

@@ -1,32 +1,32 @@
-name: Bug report
-description: Report a reproducible problem in the open-source demo.
-title: "[Bug]: "
+name: 问题反馈
+description: 反馈公开演示版中可以复现的问题
+title: "[问题] "
 labels:
   - bug
 body:
   - type: markdown
     attributes:
       value: |
-        Thanks for helping improve the project. Please do not include real participant data, internal links, credentials, or screenshots containing sensitive information.
+        感谢帮助改进项目。请勿包含真实参赛者数据、内部链接、凭据或含敏感信息的截图。
   - type: textarea
     id: summary
     attributes:
-      label: What happened?
-      description: Tell us what you expected and what actually happened.
+      label: 实际发生了什么？
+      description: 请说明你期待看到的结果和实际结果。
     validations:
       required: true
   - type: textarea
     id: reproduce
     attributes:
-      label: Steps to reproduce
+      label: 复现步骤
       placeholder: |
-        1. Open ...
-        2. Click ...
-        3. See ...
+        1. 打开 ...
+        2. 点击 ...
+        3. 看到 ...
     validations:
       required: true
   - type: input
     id: environment
     attributes:
-      label: Browser and device
-      placeholder: e.g. Chrome 126 on macOS
+      label: 浏览器与设备
+      placeholder: 例如 macOS 上的 Chrome 126

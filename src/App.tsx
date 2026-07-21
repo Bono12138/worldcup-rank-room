@@ -444,7 +444,7 @@ function TopChrome({
   return (
     <header className="top-chrome">
       <div>
-        <span className="app-caption">World Cup Rank Room</span>
+        <span className="app-caption">赛事榜单情报站</span>
         <h1>{pageLabel}</h1>
       </div>
       <div className="top-chips" aria-label="数据状态">
@@ -609,7 +609,7 @@ function HeroBanner({
     <section className="hero-banner">
       <div aria-hidden="true" className="hero-mascot-art demo-football-mark">⚽</div>
       <div className="hero-copy">
-        <span className="hero-eyebrow">OPEN-SOURCE DEMO</span>
+        <span className="hero-eyebrow">开源学习版</span>
         <h2>赛事预测榜单参考实现</h2>
         <p>
           展示榜单、赛程、AI 加分和团队对比的完整前端信息架构。当前所有姓名、团队和赛程均为虚构演示数据。
@@ -1256,7 +1256,7 @@ function FeedbackScreen({ payload }: { payload: DashboardPayload }) {
 
         <div className="method-list">
           <p>主通道：{feedback?.primaryChannel ?? 'GitHub Issues'}。</p>
-          <p>联系人：{feedback?.contactName ?? 'Bono Ackerman'}（{feedback?.contactAlias ?? '@Bono12138'}）。</p>
+          <p>联系人：{feedback?.contactName ?? 'Bono'}（{feedback?.contactAlias ?? '@Bono12138'}）。</p>
           <p>提交入口：<a href={feedbackCopy.issueUrl} rel="noreferrer" target="_blank">{feedbackCopy.issueUrl}</a></p>
         </div>
       </section>
@@ -1266,14 +1266,14 @@ function FeedbackScreen({ payload }: { payload: DashboardPayload }) {
           <summary>
             <span>
               <UserRound size={18} />
-              关于作者 / Open Source
+              关于作者 / 开源学习版
             </span>
             <ChevronDown size={16} />
           </summary>
           <div className="author-profile">
-            <span aria-hidden="true" className="author-monogram">BA</span>
+            <span aria-hidden="true" className="author-monogram">B</span>
             <div>
-              <strong>{author?.name ?? 'Bono Ackerman'} <span>{author?.alias ?? '@Bono12138'}</span></strong>
+              <strong>{author?.name ?? 'Bono'} <span>{author?.alias ?? '@Bono12138'}</span></strong>
               <p>{author?.department ?? '独立开发者 · AI 产品与数据体验'}</p>
               <p>{author?.contact ?? 'GitHub @Bono12138 · 扫描二维码添加微信'}</p>
             </div>
@@ -1283,7 +1283,7 @@ function FeedbackScreen({ payload }: { payload: DashboardPayload }) {
               这是一个从活动型数据产品中抽取出来的公开参考实现：保留产品信息架构、隐私边界和分享卡设计，移除真实组织数据与运行配置。
             </p>
             <p>
-              Bono Ackerman 关注 AI 应用、数据产品、可视化与端到端工作流；希望把真实业务里的好方法沉淀成可复用、可学习的开源作品。
+              Bono 关注 AI 应用、数据产品、可视化与端到端工作流；希望把真实业务里的好方法沉淀成可复用、可学习的开源作品。
             </p>
             <p>
               如果你想交流产品设计、数据可视化、AI 工作流或合作机会，欢迎通过 GitHub Issue 或个人微信联系我。
@@ -1343,7 +1343,7 @@ function AuthorWechatQrDialog({ onClose }: { onClose: () => void }) {
             ×
           </button>
         </div>
-        <img alt="Bono Ackerman 个人微信二维码" className="wechat-qr-image" src="/assets/bono-wechat-qr.png" />
+        <img alt="Bono 的个人微信二维码" className="wechat-qr-image" src="/assets/bono-wechat-qr.png" />
         <p>请使用微信扫一扫添加；二维码不会出现在分享卡中。</p>
       </section>
     </div>

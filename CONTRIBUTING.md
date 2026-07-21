@@ -1,20 +1,20 @@
-# Contributing
+# 贡献指南
 
-Thank you for improving Tournament Rank Room.
+感谢你愿意改进赛事榜单情报站。
 
-## Before opening a pull request
+## 提交 Pull Request 前
 
-1. Describe the product problem and expected user outcome.
-2. Keep each pull request focused; do not mix visual refactors, data-contract changes, and dependency upgrades without a clear reason.
-3. Run `npm run validate` locally.
-4. Include a screenshot or concise interaction note for visible UI changes.
+1. 写清楚要解决的产品问题和用户可感知的结果。
+2. 保持每个 PR 聚焦；除非理由明确，不要把视觉重构、数据契约变更和依赖升级混在一起。
+3. 本地执行 `npm run validate`。
+4. 只要改动了可见界面，请附上脱敏截图或简短的交互说明。
 
-## Data and privacy rule
+## 数据与隐私规则
 
-Only fictional demo data may enter `public/data/` in this repository. Do not add real names, team structures, raw exports, account identifiers, screenshots containing internal systems, credentials, cookies, or API responses.
+本仓库的 `public/data/` 只能出现完全虚构的演示数据。请勿提交真实姓名、团队结构、原始导出、账号标识、内部系统截图、凭据、Cookie 或 API 响应。
 
-If you are adapting the project for your organization, keep its source mappings and generated production data in a separate private environment.
+如果你要把此项目适配到自己的组织，请把源映射和生成后的生产数据保存在独立的私有环境。
 
-## Design rule
+## 设计规则
 
-Prefer clear hierarchy and explainable metrics over ornamental complexity. A leaderboard should make it obvious what changed, why it matters, and what a user can do next.
+优先保证信息层级、指标口径和下一步动作清楚可解释，而不是为了装饰增加复杂度。一个榜单应让使用者一眼看出：发生了什么变化、为什么重要、接下来可以做什么。
