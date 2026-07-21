@@ -32,7 +32,7 @@ describe('dashboard view helpers', () => {
   it('exposes public feedback and author routes', () => {
     expect(siteMastheadCopy({} as DashboardPayload).description).toContain('脱敏');
     expect(siteFooterCopy()).toEqual({
-      text: 'Tournament Rank Room · Open-source reference implementation by Bono Ackerman',
+      text: '赛事榜单情报站 · Bono 维护的开源学习版',
       profileUrl: 'https://github.com/Bono12138',
       issueUrl: 'https://github.com/Bono12138/worldcup-rank-room/issues/new/choose',
     });

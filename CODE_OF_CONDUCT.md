@@ -1,7 +1,7 @@
-# Code of Conduct
+# 社区行为准则
 
-We want this project to be a welcoming space for thoughtful product, data, and engineering discussion.
+希望这里成为一个可以认真讨论产品、数据和工程实践的友好空间。
 
-Be respectful, focus criticism on ideas and implementations, and avoid sharing private information about people or organizations. Harassment, discrimination, doxxing, and attempts to obtain confidential data are not welcome.
+请尊重他人，把批评聚焦在想法和实现上；不要分享任何个人或组织的私有信息。骚扰、歧视、人肉、试图获取机密数据等行为都不被接受。
 
-For concerns, contact the maintainer through the GitHub profile linked in the README.
+如有相关问题，请通过 README 中的 GitHub 主页联系维护者 Bono。

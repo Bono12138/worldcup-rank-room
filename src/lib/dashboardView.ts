@@ -262,7 +262,7 @@ export function formatPercent(value: number): string {
 
 export function siteMastheadCopy(_payload: DashboardPayload): SiteMastheadCopy {
   return {
-    title: 'Tournament Rank Room',
+    title: '赛事榜单情报站',
     description: '一个可复用、默认脱敏的赛事预测榜单前端参考实现。',
     primaryAction: '示例赛程',
     secondaryAction: '总积分榜',
@@ -302,7 +302,7 @@ export function siteNavigationSections(): SiteNavigationSection[] {
 
 export function siteFooterCopy(): SiteFooterCopy {
   return {
-    text: 'Tournament Rank Room · Open-source reference implementation by Bono Ackerman',
+    text: '赛事榜单情报站 · Bono 维护的开源学习版',
     profileUrl: 'https://github.com/Bono12138',
     issueUrl: 'https://github.com/Bono12138/worldcup-rank-room/issues/new/choose',
   };
