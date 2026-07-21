@@ -1,6 +1,6 @@
 {
   "copy": {
-    "title": "Tournament Rank Room",
+    "title": "赛事榜单情报站",
     "subtitle": "用于学习数据产品信息架构与隐私边界的公开演示。",
     "updateWindow": "示例数据不会自动更新。",
     "activityIntro": "这是一套完全虚构的演示数据，用于展示赛事预测榜单、团队聚合、AI 加分与分享卡的前端产品结构。",
@@ -579,14 +579,14 @@
     { "label": "AI 加分贡献", "formula": "团队内 AI 提问加分的合计。" }
   ],
   "author": {
-    "name": "Bono Ackerman",
+    "name": "Bono",
     "alias": "@Bono12138",
     "department": "独立开发者 · AI 产品与数据体验",
     "contact": "GitHub @Bono12138 · 扫描二维码添加微信"
   },
   "feedback": {
     "primaryChannel": "GitHub Issues",
-    "contactName": "Bono Ackerman",
+    "contactName": "Bono",
     "contactAlias": "@Bono12138",
     "suggestedTemplate": "问题类型 / 页面位置 / 截图 / 期望结果 / 发生时间"
   },

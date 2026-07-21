@@ -1,23 +1,23 @@
-# Security and data handling
+# 安全与数据处理
 
-## Scope of the public repository
+## 公开仓库的范围
 
-This repository is an open-source learning edition. Its data is fictional and its contact QR code is the author's explicit opt-in contact method.
+这是一个开源学习版。数据完全虚构；个人微信二维码是作者主动授权的公开联系选项。
 
-Never commit or publish:
+绝不能提交或发布：
 
-- access tokens, API keys, cookies, authentication headers, or local environment files;
-- source-system exports, account identifiers, employee identifiers, or raw organization paths;
-- screenshots, logs, analytics payloads, or support records containing private information;
-- production deployment configuration unless it has been independently reviewed for public release.
+- Access Token、API Key、Cookie、认证请求头或本地环境文件；
+- 源系统导出、账号或员工标识、原始组织路径；
+- 含私人信息的截图、日志、分析事件或支持记录；
+- 未经过独立公开审查的生产部署配置。
 
-## Reporting a security issue
+## 报告安全问题
 
-Please do not post a suspected secret or a reproducible private-data path in a public issue. Use the repository owner's GitHub profile to request a private contact channel and share the minimum necessary detail.
+不要在公开 Issue 中粘贴疑似密钥或可复现的私有数据路径。请先通过 README 中的 GitHub 主页联系维护者，并只提供排查所必需的最少信息。
 
-## Maintainer checklist
+## 维护者检查单
 
-- Review `git diff --check` and `git status --short` before every push.
-- Search for unexpected URLs, credentials, and personal identifiers before publication.
-- Run `npm run validate`.
-- Treat a contact method as opt-in, scoped content; never reuse it in generated data or analytics.
+- 每次推送前检查 `git diff --check` 与 `git status --short`。
+- 发布前检索意外 URL、凭据和个人标识。
+- 执行 `npm run validate`。
+- 联系方式仅作为作者主动授权、范围明确的内容；不要把它复用到生成数据、分析事件或分享卡中。
