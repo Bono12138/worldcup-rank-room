@@ -1,0 +1,607 @@
+{
+  "copy": {
+    "title": "Tournament Rank Room",
+    "subtitle": "用于学习数据产品信息架构与隐私边界的公开演示。",
+    "updateWindow": "示例数据不会自动更新。",
+    "activityIntro": "这是一套完全虚构的演示数据，用于展示赛事预测榜单、团队聚合、AI 加分与分享卡的前端产品结构。",
+    "scoringRules": [
+      "总积分 = 预测积分 + AI 提问加分。",
+      "示例中每次正确预测记 5 分。",
+      "AI 提问加分仅用于演示数据结构，不代表任何真实评审。"
+    ]
+  },
+  "hero": {
+    "focusRank": 1,
+    "focusRankDelta": 1,
+    "focusTotalScore": 125,
+    "biggestRankDelta": 2,
+    "openMatchCount": 2,
+    "leaderboardCount": 8,
+    "departmentCount": 3
+  },
+  "topThree": [
+    {
+      "displayName": "Aster",
+      "departmentLabel": "Demo League / Product Lab / Northstar Team",
+      "rank": 1,
+      "previousRank": 2,
+      "rankDelta": 1,
+      "totalScore": 125,
+      "scoreDelta": 10,
+      "correctCount": 25,
+      "correctDelta": 2,
+      "submissionCount": 30,
+      "submissionDelta": 1,
+      "winRate": 0.8333,
+      "predictionScore": 105,
+      "aiQuestionBonus": 20
+    },
+    {
+      "displayName": "Boreal",
+      "departmentLabel": "Demo League / Data Lab / Telescope Team",
+      "rank": 2,
+      "previousRank": 1,
+      "rankDelta": -1,
+      "totalScore": 120,
+      "scoreDelta": 5,
+      "correctCount": 24,
+      "correctDelta": 1,
+      "submissionCount": 30,
+      "submissionDelta": 1,
+      "winRate": 0.8,
+      "predictionScore": 115,
+      "aiQuestionBonus": 5
+    },
+    {
+      "displayName": "Cobalt",
+      "departmentLabel": "Demo League / Engineering Lab / Lighthouse Team",
+      "rank": 3,
+      "previousRank": 5,
+      "rankDelta": 2,
+      "totalScore": 110,
+      "scoreDelta": 15,
+      "correctCount": 22,
+      "correctDelta": 3,
+      "submissionCount": 29,
+      "submissionDelta": 2,
+      "winRate": 0.7586,
+      "predictionScore": 100,
+      "aiQuestionBonus": 10
+    }
+  ],
+  "rows": [
+    {
+      "displayName": "Aster",
+      "departmentLabel": "Demo League / Product Lab / Northstar Team",
+      "rank": 1,
+      "previousRank": 2,
+      "rankDelta": 1,
+      "totalScore": 125,
+      "scoreDelta": 10,
+      "correctCount": 25,
+      "correctDelta": 2,
+      "submissionCount": 30,
+      "submissionDelta": 1,
+      "winRate": 0.8333,
+      "predictionScore": 105,
+      "aiQuestionBonus": 20
+    },
+    {
+      "displayName": "Boreal",
+      "departmentLabel": "Demo League / Data Lab / Telescope Team",
+      "rank": 2,
+      "previousRank": 1,
+      "rankDelta": -1,
+      "totalScore": 120,
+      "scoreDelta": 5,
+      "correctCount": 24,
+      "correctDelta": 1,
+      "submissionCount": 30,
+      "submissionDelta": 1,
+      "winRate": 0.8,
+      "predictionScore": 115,
+      "aiQuestionBonus": 5
+    },
+    {
+      "displayName": "Cobalt",
+      "departmentLabel": "Demo League / Engineering Lab / Lighthouse Team",
+      "rank": 3,
+      "previousRank": 5,
+      "rankDelta": 2,
+      "totalScore": 110,
+      "scoreDelta": 15,
+      "correctCount": 22,
+      "correctDelta": 3,
+      "submissionCount": 29,
+      "submissionDelta": 2,
+      "winRate": 0.7586,
+      "predictionScore": 100,
+      "aiQuestionBonus": 10
+    },
+    {
+      "displayName": "Dawn",
+      "departmentLabel": "Demo League / Product Lab / Northstar Team",
+      "rank": 4,
+      "previousRank": 4,
+      "rankDelta": 0,
+      "totalScore": 100,
+      "scoreDelta": 10,
+      "correctCount": 20,
+      "correctDelta": 2,
+      "submissionCount": 28,
+      "submissionDelta": 1,
+      "winRate": 0.7143,
+      "predictionScore": 95,
+      "aiQuestionBonus": 5
+    },
+    {
+      "displayName": "Echo",
+      "departmentLabel": "Demo League / Data Lab / Telescope Team",
+      "rank": 5,
+      "previousRank": 7,
+      "rankDelta": 2,
+      "totalScore": 95,
+      "scoreDelta": 15,
+      "correctCount": 19,
+      "correctDelta": 3,
+      "submissionCount": 27,
+      "submissionDelta": 2,
+      "winRate": 0.7037,
+      "predictionScore": 85,
+      "aiQuestionBonus": 10
+    },
+    {
+      "displayName": "Fjord",
+      "departmentLabel": "Demo League / Engineering Lab / Lighthouse Team",
+      "rank": 6,
+      "previousRank": 3,
+      "rankDelta": -3,
+      "totalScore": 90,
+      "scoreDelta": 0,
+      "correctCount": 18,
+      "correctDelta": 0,
+      "submissionCount": 27,
+      "submissionDelta": 0,
+      "winRate": 0.6667,
+      "predictionScore": 90,
+      "aiQuestionBonus": 0
+    },
+    {
+      "displayName": "Grove",
+      "departmentLabel": "Demo League / Product Lab / Northstar Team",
+      "rank": 7,
+      "previousRank": 8,
+      "rankDelta": 1,
+      "totalScore": 85,
+      "scoreDelta": 10,
+      "correctCount": 17,
+      "correctDelta": 2,
+      "submissionCount": 26,
+      "submissionDelta": 1,
+      "winRate": 0.6538,
+      "predictionScore": 80,
+      "aiQuestionBonus": 5
+    },
+    {
+      "displayName": "Halo",
+      "departmentLabel": "Demo League / Data Lab / Telescope Team",
+      "rank": 8,
+      "previousRank": 6,
+      "rankDelta": -2,
+      "totalScore": 80,
+      "scoreDelta": 5,
+      "correctCount": 16,
+      "correctDelta": 1,
+      "submissionCount": 25,
+      "submissionDelta": 1,
+      "winRate": 0.64,
+      "predictionScore": 75,
+      "aiQuestionBonus": 5
+    }
+  ],
+  "winRateLeaders": [
+    {
+      "displayName": "Aster",
+      "departmentLabel": "Demo League / Product Lab / Northstar Team",
+      "rank": 1,
+      "previousRank": 2,
+      "rankDelta": 1,
+      "totalScore": 125,
+      "scoreDelta": 10,
+      "correctCount": 25,
+      "correctDelta": 2,
+      "submissionCount": 30,
+      "submissionDelta": 1,
+      "winRate": 0.8333,
+      "predictionScore": 105,
+      "aiQuestionBonus": 20
+    },
+    {
+      "displayName": "Boreal",
+      "departmentLabel": "Demo League / Data Lab / Telescope Team",
+      "rank": 2,
+      "previousRank": 1,
+      "rankDelta": -1,
+      "totalScore": 120,
+      "scoreDelta": 5,
+      "correctCount": 24,
+      "correctDelta": 1,
+      "submissionCount": 30,
+      "submissionDelta": 1,
+      "winRate": 0.8,
+      "predictionScore": 115,
+      "aiQuestionBonus": 5
+    },
+    {
+      "displayName": "Cobalt",
+      "departmentLabel": "Demo League / Engineering Lab / Lighthouse Team",
+      "rank": 3,
+      "previousRank": 5,
+      "rankDelta": 2,
+      "totalScore": 110,
+      "scoreDelta": 15,
+      "correctCount": 22,
+      "correctDelta": 3,
+      "submissionCount": 29,
+      "submissionDelta": 2,
+      "winRate": 0.7586,
+      "predictionScore": 100,
+      "aiQuestionBonus": 10
+    }
+  ],
+  "byRank": [
+    {
+      "displayName": "Cobalt",
+      "departmentLabel": "Demo League / Engineering Lab / Lighthouse Team",
+      "rank": 3,
+      "previousRank": 5,
+      "rankDelta": 2,
+      "totalScore": 110,
+      "scoreDelta": 15,
+      "correctCount": 22,
+      "correctDelta": 3,
+      "submissionCount": 29,
+      "submissionDelta": 2,
+      "winRate": 0.7586,
+      "predictionScore": 100,
+      "aiQuestionBonus": 10
+    },
+    {
+      "displayName": "Echo",
+      "departmentLabel": "Demo League / Data Lab / Telescope Team",
+      "rank": 5,
+      "previousRank": 7,
+      "rankDelta": 2,
+      "totalScore": 95,
+      "scoreDelta": 15,
+      "correctCount": 19,
+      "correctDelta": 3,
+      "submissionCount": 27,
+      "submissionDelta": 2,
+      "winRate": 0.7037,
+      "predictionScore": 85,
+      "aiQuestionBonus": 10
+    },
+    {
+      "displayName": "Aster",
+      "departmentLabel": "Demo League / Product Lab / Northstar Team",
+      "rank": 1,
+      "previousRank": 2,
+      "rankDelta": 1,
+      "totalScore": 125,
+      "scoreDelta": 10,
+      "correctCount": 25,
+      "correctDelta": 2,
+      "submissionCount": 30,
+      "submissionDelta": 1,
+      "winRate": 0.8333,
+      "predictionScore": 105,
+      "aiQuestionBonus": 20
+    }
+  ],
+  "byScore": [
+    {
+      "displayName": "Cobalt",
+      "departmentLabel": "Demo League / Engineering Lab / Lighthouse Team",
+      "rank": 3,
+      "previousRank": 5,
+      "rankDelta": 2,
+      "totalScore": 110,
+      "scoreDelta": 15,
+      "correctCount": 22,
+      "correctDelta": 3,
+      "submissionCount": 29,
+      "submissionDelta": 2,
+      "winRate": 0.7586,
+      "predictionScore": 100,
+      "aiQuestionBonus": 10
+    },
+    {
+      "displayName": "Echo",
+      "departmentLabel": "Demo League / Data Lab / Telescope Team",
+      "rank": 5,
+      "previousRank": 7,
+      "rankDelta": 2,
+      "totalScore": 95,
+      "scoreDelta": 15,
+      "correctCount": 19,
+      "correctDelta": 3,
+      "submissionCount": 27,
+      "submissionDelta": 2,
+      "winRate": 0.7037,
+      "predictionScore": 85,
+      "aiQuestionBonus": 10
+    },
+    {
+      "displayName": "Dawn",
+      "departmentLabel": "Demo League / Product Lab / Northstar Team",
+      "rank": 4,
+      "previousRank": 4,
+      "rankDelta": 0,
+      "totalScore": 100,
+      "scoreDelta": 10,
+      "correctCount": 20,
+      "correctDelta": 2,
+      "submissionCount": 28,
+      "submissionDelta": 1,
+      "winRate": 0.7143,
+      "predictionScore": 95,
+      "aiQuestionBonus": 5
+    }
+  ],
+  "rowsByDepartment": [
+    {
+      "departmentLabel": "Demo League / Product Lab",
+      "participantCount": 3,
+      "totalScoreSum": 310,
+      "avgScorePerParticipant": 103.3,
+      "submissionCountSum": 84,
+      "avgSubmissionPerParticipant": 28,
+      "correctCountSum": 62,
+      "avgCorrectPerParticipant": 20.7,
+      "aiQuestionBonusSum": 30,
+      "aiBonusParticipantCount": 3
+    },
+    {
+      "departmentLabel": "Demo League / Engineering Lab",
+      "participantCount": 2,
+      "totalScoreSum": 200,
+      "avgScorePerParticipant": 100,
+      "submissionCountSum": 56,
+      "avgSubmissionPerParticipant": 28,
+      "correctCountSum": 40,
+      "avgCorrectPerParticipant": 20,
+      "aiQuestionBonusSum": 10,
+      "aiBonusParticipantCount": 1
+    },
+    {
+      "departmentLabel": "Demo League / Data Lab",
+      "participantCount": 3,
+      "totalScoreSum": 295,
+      "avgScorePerParticipant": 98.3,
+      "submissionCountSum": 82,
+      "avgSubmissionPerParticipant": 27.3,
+      "correctCountSum": 59,
+      "avgCorrectPerParticipant": 19.7,
+      "aiQuestionBonusSum": 20,
+      "aiBonusParticipantCount": 3
+    }
+  ],
+  "levels": [
+    {
+      "key": "team",
+      "label": "示例团队",
+      "description": "以虚构小团队聚合的示例口径。",
+      "level": 3,
+      "minParticipantCount": 1,
+      "rows": [
+        {
+          "departmentLabel": "Demo League / Product Lab / Northstar Team",
+          "participantCount": 3,
+          "totalScoreSum": 310,
+          "avgScorePerParticipant": 103.3,
+          "submissionCountSum": 84,
+          "avgSubmissionPerParticipant": 28,
+          "correctCountSum": 62,
+          "avgCorrectPerParticipant": 20.7,
+          "aiQuestionBonusSum": 30,
+          "aiBonusParticipantCount": 3
+        },
+        {
+          "departmentLabel": "Demo League / Engineering Lab / Lighthouse Team",
+          "participantCount": 2,
+          "totalScoreSum": 200,
+          "avgScorePerParticipant": 100,
+          "submissionCountSum": 56,
+          "avgSubmissionPerParticipant": 28,
+          "correctCountSum": 40,
+          "avgCorrectPerParticipant": 20,
+          "aiQuestionBonusSum": 10,
+          "aiBonusParticipantCount": 1
+        },
+        {
+          "departmentLabel": "Demo League / Data Lab / Telescope Team",
+          "participantCount": 3,
+          "totalScoreSum": 295,
+          "avgScorePerParticipant": 98.3,
+          "submissionCountSum": 82,
+          "avgSubmissionPerParticipant": 27.3,
+          "correctCountSum": 59,
+          "avgCorrectPerParticipant": 19.7,
+          "aiQuestionBonusSum": 20,
+          "aiBonusParticipantCount": 3
+        }
+      ]
+    },
+    {
+      "key": "department",
+      "label": "示例部门",
+      "description": "用于赛事全景分享卡的人均得分口径。",
+      "level": 2,
+      "minParticipantCount": 1,
+      "rows": [
+        {
+          "departmentLabel": "Demo League / Product Lab",
+          "participantCount": 3,
+          "totalScoreSum": 310,
+          "avgScorePerParticipant": 103.3,
+          "submissionCountSum": 84,
+          "avgSubmissionPerParticipant": 28,
+          "correctCountSum": 62,
+          "avgCorrectPerParticipant": 20.7,
+          "aiQuestionBonusSum": 30,
+          "aiBonusParticipantCount": 3
+        },
+        {
+          "departmentLabel": "Demo League / Engineering Lab",
+          "participantCount": 2,
+          "totalScoreSum": 200,
+          "avgScorePerParticipant": 100,
+          "submissionCountSum": 56,
+          "avgSubmissionPerParticipant": 28,
+          "correctCountSum": 40,
+          "avgCorrectPerParticipant": 20,
+          "aiQuestionBonusSum": 10,
+          "aiBonusParticipantCount": 1
+        },
+        {
+          "departmentLabel": "Demo League / Data Lab",
+          "participantCount": 3,
+          "totalScoreSum": 295,
+          "avgScorePerParticipant": 98.3,
+          "submissionCountSum": 82,
+          "avgSubmissionPerParticipant": 27.3,
+          "correctCountSum": 59,
+          "avgCorrectPerParticipant": 19.7,
+          "aiQuestionBonusSum": 20,
+          "aiBonusParticipantCount": 3
+        }
+      ]
+    },
+    {
+      "key": "division",
+      "label": "示例联盟",
+      "description": "顶层聚合口径。",
+      "level": 1,
+      "minParticipantCount": 1,
+      "rows": [
+        {
+          "departmentLabel": "Demo League",
+          "participantCount": 8,
+          "totalScoreSum": 805,
+          "avgScorePerParticipant": 100.6,
+          "submissionCountSum": 222,
+          "avgSubmissionPerParticipant": 27.8,
+          "correctCountSum": 161,
+          "avgCorrectPerParticipant": 20.1,
+          "aiQuestionBonusSum": 60,
+          "aiBonusParticipantCount": 7
+        }
+      ]
+    }
+  ],
+  "openMatches": [
+    {
+      "matchLabel": "日本 vs 加拿大",
+      "stage": "示例小组赛",
+      "status": "open",
+      "kickoffLabel": "2026-06-15 20:00",
+      "deadlineLabel": "2026-06-15 18:00",
+      "submissionCount": 8
+    },
+    {
+      "matchLabel": "巴西 vs 西班牙",
+      "stage": "示例淘汰赛",
+      "status": "scheduled",
+      "kickoffLabel": "2026-06-16 21:00",
+      "deadlineLabel": "2026-06-16 19:00",
+      "submissionCount": 6
+    }
+  ],
+  "downloadsEnabled": false,
+  "bestAiEntries": [
+    {
+      "displayName": "Aster",
+      "departmentLabel": "Demo League / Product Lab / Northstar Team",
+      "matchLabel": "日本 vs 加拿大",
+      "predictionLabel": "示例胜负判断",
+      "submittedAtLabel": "2026-01-15 09:00",
+      "availabilityLabel": "演示数据，不提供下载",
+      "downloadsEnabled": false
+    },
+    {
+      "displayName": "Cobalt",
+      "departmentLabel": "Demo League / Engineering Lab / Lighthouse Team",
+      "matchLabel": "巴西 vs 西班牙",
+      "predictionLabel": "示例风险分析",
+      "submittedAtLabel": "2026-01-14 16:30",
+      "availabilityLabel": "演示数据，不提供下载",
+      "downloadsEnabled": false
+    }
+  ],
+  "aiQuestionBonusLeaders": [
+    {
+      "displayName": "Aster",
+      "departmentLabel": "Demo League / Product Lab / Northstar Team",
+      "rank": 1,
+      "totalScore": 125,
+      "predictionScore": 105,
+      "aiQuestionBonus": 20
+    },
+    {
+      "displayName": "Cobalt",
+      "departmentLabel": "Demo League / Engineering Lab / Lighthouse Team",
+      "rank": 3,
+      "totalScore": 110,
+      "predictionScore": 100,
+      "aiQuestionBonus": 10
+    },
+    {
+      "displayName": "Echo",
+      "departmentLabel": "Demo League / Data Lab / Telescope Team",
+      "rank": 5,
+      "totalScore": 95,
+      "predictionScore": 85,
+      "aiQuestionBonus": 10
+    }
+  ],
+  "updateWindow": "示例数据不会自动更新。",
+  "activityIntro": "静态演示数据仅用于说明前端结构；真实业务接入前应先完成数据契约、权限和隐私评审。",
+  "scoringRules": [
+    "总积分 = 预测积分 + AI 提问加分。",
+    "每次正确预测的计分规则由使用者自行配置。",
+    "不要将个人身份、账号或原始接口响应下发到浏览器。"
+  ],
+  "metricDefinitions": [
+    { "label": "总积分", "formula": "预测积分 + AI 提问加分。" },
+    { "label": "排名变化", "formula": "基线快照排名 - 当前排名；正数表示上升。" },
+    { "label": "参赛者人均分", "formula": "团队总积分 / 当前在榜参赛人数。" },
+    { "label": "AI 加分贡献", "formula": "团队内 AI 提问加分的合计。" }
+  ],
+  "author": {
+    "name": "Bono Ackerman",
+    "alias": "@Bono12138",
+    "department": "独立开发者 · AI 产品与数据体验",
+    "contact": "GitHub @Bono12138 · 扫描二维码添加微信"
+  },
+  "feedback": {
+    "primaryChannel": "GitHub Issues",
+    "contactName": "Bono Ackerman",
+    "contactAlias": "@Bono12138",
+    "suggestedTemplate": "问题类型 / 页面位置 / 截图 / 期望结果 / 发生时间"
+  },
+  "notes": [
+    "本仓库使用完全虚构的示例姓名、团队和赛程，不包含原始业务数据。",
+    "浏览器只读取已发布的静态 JSON，不读取账号、Cookie、密钥或内部接口。",
+    "公开版将作者主动授权的联系方式与演示数据严格分离。"
+  ],
+  "winRateMinimumSubmissions": 10,
+  "minimumDepartmentParticipants": 1,
+  "participantNameMode": "pseudonymized",
+  "departmentNameMode": "pseudonymized",
+  "ambiguousNicknameCount": 0,
+  "snapshotId": "demo-20260115-v1",
+  "baselineSnapshotId": "demo-20260108-v1",
+  "baselineMode": "previousSnapshot",
+  "updatedAtLabel": "示例快照 · 2026-01-15"
+}
